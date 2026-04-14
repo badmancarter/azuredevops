@@ -1,0 +1,10 @@
+pool:
+  name: SelfHostedPool
+
+steps:
+- script: |
+    echo "Running on self-hosted agent"
+    uname -a
+    whoami
+    df -h
+  displayName: "Basic System Info"
